@@ -1,0 +1,53 @@
+{
+  "app_name": "KnowToDo",
+  "latest_version": "2.4.2",
+  "updated_at": "2026-11-29",
+  "repo": "arpes040506/KnowToDo",
+  "site_url": "https://arpes040506.github.io/KnowToDo/",
+  "releases": [
+    {
+      "version": "V2.4.2",
+      "date": "2026.11.29",
+      "badge": "LATEST",
+      "title": "고해상도 동기화(↻) 벡터 아이콘 개선 · 공식 웹사이트 업데이트 자동 연동",
+      "highlights": [
+        "좌측 사이드바 하단 동기화(↻) 아이콘을 16배율(4×4) 슈퍼샘플링 원형 아크 + 접선 삼각 화살촉 벡터로 재설계하여 뭉개짐 해결",
+        "공식 웹사이트(arpes040506.github.io/KnowToDo)와 로컬 UPDATE_LIST / updates.json 실시간 타임라인 연동 엔진 구축",
+        "환경 설정(⚙) 탭 내 [🌐 웹사이트 업데이트 연동] 및 [📄 업데이트 기록 열기] 원클릭 도구 탑재"
+      ]
+    },
+    {
+      "version": "V2.4.1",
+      "date": "2026.11.29",
+      "badge": "AI & BRAND",
+      "title": "Gemini AI 문맥 기반 '실제 계획' 전용 선별 · 16x 슈퍼샘플링 브랜드 헤더",
+      "highlights": [
+        "카카오톡 '나와의 채팅' 대화를 말풍선 블록 단위로 분석하여 프롬프트 초안·피드백·잡담은 제외하고 실제 수행할 계획·일정만 추출",
+        "Gemini 최신 Flash 모델 우선 호출 및 실시간 사용 가능 모델 자동 탐색(Auto-Discovery) + 순수 HTTPS REST 이중 폴백 적용",
+        "상단 헤더에 [K✓✦] KnowToDo ✦ with Gemini 블루→바이올렛 그라데이션 고해상도 브랜드 로고 적용 및 텍스트 줄바꿈 여백 보정"
+      ]
+    },
+    {
+      "version": "V2.4.0",
+      "date": "2026.11.29",
+      "badge": "UI & SYNC",
+      "title": "Live Simulator 1:1 UI 통합 · 네이티브 카톡 연동 패치 · 0~48px 외곽 곡률",
+      "highlights": [
+        "웹사이트 Live Simulator와 동일한 풀높이 사이드바(#EEF3FA), 일체형 캡슐 빠른 추가 바, 동기화됨 ✓ 배지, 45° 입체 빨간 압정(📌) 적용",
+        "Windows 기본 타이틀바 재생성 원천 차단 및 0px(직각) ~ 48px(대곡률) 외곽 창·카드·전 버튼 실시간 곡률 동기화",
+        "pyperclip 의존성을 제거한 순수 64비트 Win32 CF_UNICODETEXT 클립보드 엔진 및 수집 중 위젯 TOPMOST 일시 해제로 카톡 연동 완성"
+      ]
+    },
+    {
+      "version": "V2.3.0",
+      "date": "2026.11.29",
+      "badge": "SECURITY & HD",
+      "title": "개인정보 로컬 분리 보관 · 초기 설정 마법사 · 전 영역 SDF 안티앨리어싱",
+      "highlights": [
+        "카카오톡 계정 및 API 키를 코드에서 분리(knowtodo_credentials.json)하고 첫 부팅 시 입력 탭 자동 실행 -> 완료 시 자동 재시작",
+        "첫 실행 시 항상 위 고정(📌) 기본 활성화 및 테마 도트·컬러 스와치·슬라이더 노브 등 전 영역 SDF 정원 렌더링 적용",
+        "표준 32비트 무압축 멀티해상도(16~256px) 브랜드 .ico 및 원클릭 배포용 Setup.exe 설치 마법사 구축"
+      ]
+    }
+  ]
+}
