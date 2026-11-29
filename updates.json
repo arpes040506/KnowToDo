@@ -1,14 +1,25 @@
 {
   "app_name": "KnowToDo",
-  "latest_version": "2.4.2",
+  "latest_version": "2.4.3",
   "updated_at": "2026-11-29",
   "repo": "arpes040506/KnowToDo",
   "site_url": "https://arpes040506.github.io/KnowToDo/",
   "releases": [
     {
+      "version": "V2.4.3",
+      "date": "2026.11.29",
+      "badge": "LATEST · ONBOARDING",
+      "title": "원클릭 Gemini API 키 발급 리다이렉트 · 클립보드 자동 수집 & 실시간 인증 마법사",
+      "highlights": [
+        "초기 설정 화면에 무료 Gemini API 키 3단계 발급 가이드 및 [🔑 무료 API 키 받기 ↗] 원클릭 브라우저 리다이렉트 탑재",
+        "AI Studio에서 API 키 [복사] 클릭 즉시 클립보드를 자동 감지(신규 AQ. 및 기존 AIza 포맷 지원)하여 붙여넣기 없이 자동 입력",
+        "표준 x-goog-api-key 헤더 기반 Google 서버 실시간 유효성 검증 및 완료 시 위젯 자동 최상단 복귀 적용"
+      ]
+    },
+    {
       "version": "V2.4.2",
       "date": "2026.11.29",
-      "badge": "LATEST",
+      "badge": "VECTOR & WEB",
       "title": "고해상도 동기화(↻) 벡터 아이콘 개선 · 공식 웹사이트 업데이트 자동 연동",
       "highlights": [
         "좌측 사이드바 하단 동기화(↻) 아이콘을 16배율(4×4) 슈퍼샘플링 원형 아크 + 접선 삼각 화살촉 벡터로 재설계하여 뭉개짐 해결",
