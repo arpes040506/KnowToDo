@@ -1,19 +1,32 @@
 {
   "app_name": "KnowToDo",
-  "latest_version": "3.0.2",
-  "latest_exe_version": "v2.4.5",
-  "latest_exe_name": "KnowToDo_V2.4.5_Setup.exe",
-  "latest_exe_url": "https://github.com/arpes040506/KnowToDo/releases/download/v2.4.5/KnowToDo_V2.4.5_Setup.exe",
+  "latest_version": "3.0.3",
+  "latest_exe_version": "v3.0.1",
+  "latest_exe_name": "KnowToDo_V3.0.1_Setup.exe",
+  "latest_exe_url": "https://github.com/arpes040506/KnowToDo/releases/download/v3.0.1/KnowToDo_V3.0.1_Setup.exe",
   "latest_exe_size_bytes": 27291136,
   "updated_at": "2026-12-04",
   "repo": "arpes040506/KnowToDo",
   "site_url": "https://arpes040506.github.io/KnowToDo/",
   "releases": [
     {
+      "version": "V3.0.3",
+      "category": "v3",
+      "date": "2026.12.04",
+      "badge": "LATEST · UI 정밀 보정 & iOS Google 동기화",
+      "title": "카드 모서리 겹침 완전 해결 · 4x SSAA 벡터 리셋/창 컨트롤 · 균등 2열 프리셋 · KnowToDo iOS 앱 출시",
+      "highlights": [
+        "모서리 곡률 48px 설정 시 카드 모서리 마스크가 제목·버튼·슬라이더 끝단을 가리던 z-order 및 내부 여백 버그를 수학적 안전 여백과 레이어 리프팅으로 완전 해결",
+        "깨지던 유니코드 리셋 기호(↺)와 작던 모니터 전환(⇄) 버튼을 4x SSAA 벡터 아이콘 버튼(VectorIconPillButton)으로 전면 교체",
+        "6종 컬러 프리셋과 배경색·강조색 직접 고르기 버튼을 반응형 균등 2열 그리드로 정렬하고 창 투명도 100% 슬라이더 핸들 하단 잘림 제거",
+        "Google 계정 로그인 및 Firebase 실시간 클라우드 동기화(iOS ↔ Windows)를 지원하는 KnowToDo iOS 앱(Noto Sans Light / Arial, 6종 테마, 홈 화면 설치 PWA) 신설"
+      ]
+    },
+    {
       "version": "V3.0.2",
       "category": "v3",
       "date": "2026.12.04",
-      "badge": "LATEST · 4x SSAA 업스케일링 & 초고속 리사이즈",
+      "badge": "V3.0.2 · 4x SSAA 업스케일링 & 초고속 리사이즈",
       "title": "4x SSAA LANCZOS 초고해상도 업스케일링 · Per-Monitor V2 HiDPI · 지연 제로 Win32 멀티엣지 리사이즈",
       "highlights": [
         "로고·아이콘·체크박스·필 버튼·슬라이더·카드 4모서리 곡률을 400%(4x SSAA) 내부 업스케일링 후 LANCZOS 안티앨리어싱으로 렌더링해 계단 현상과 흐림 완전 제거",
