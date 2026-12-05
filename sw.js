@@ -67,10 +67,14 @@ if (!self.define) {
     });
   };
 }
-define(['./workbox-afac4cd2'], (function (workbox) { 'use strict';
+define(['./workbox-d667eb67'], (function (workbox) { 'use strict';
 
-  self.skipWaiting();
-  workbox.clientsClaim();
+  self.addEventListener('message', event => {
+    if (event.data && event.data.type === 'SKIP_WAITING') {
+      self.skipWaiting();
+    }
+  });
+
   /**
    * The precacheAndRoute() method efficiently caches and responds to
    * requests for URLs in the manifest.
@@ -99,7 +103,7 @@ define(['./workbox-afac4cd2'], (function (workbox) { 'use strict';
     "revision": "2c116252f647a7896604095cc41a42bf"
   }, {
     "url": "index.html",
-    "revision": "c860db9bea8bd611d3f72abca373a337"
+    "revision": "b030282d7a9e3fc674749ceb5e69a7d0"
   }, {
     "url": "icon.svg",
     "revision": "b9536092cedfcded7b5852eeb7535089"
@@ -107,10 +111,10 @@ define(['./workbox-afac4cd2'], (function (workbox) { 'use strict';
     "url": "apple-touch-icon.png",
     "revision": "0df2e9e48648819cdb3f95db453c2a52"
   }, {
-    "url": "assets/index-Dy2Ah2zZ.css",
+    "url": "assets/index-Cxnk7vtX.css",
     "revision": null
   }, {
-    "url": "assets/index-DL92WAb6.js",
+    "url": "assets/index-Bje8XL0w.js",
     "revision": null
   }, {
     "url": "apple-touch-icon.png",
@@ -129,12 +133,13 @@ define(['./workbox-afac4cd2'], (function (workbox) { 'use strict';
     "revision": "f2d21a23189726d8848146b2614abab3"
   }, {
     "url": "manifest.webmanifest",
-    "revision": "fa09454f87202ea3a2365bf77e980960"
+    "revision": "57d77b21419a297acb6c7ed1a18c3da5"
   }], {});
   workbox.cleanupOutdatedCaches();
   workbox.registerRoute(new workbox.NavigationRoute(workbox.createHandlerBoundToURL("index.html"), {
-    denylist: [/^\/api\//, /^\/ads\.txt$/]
+    denylist: [/^\/api\//, /^\/ads\.txt$/, /version\.json$/]
   }));
+  workbox.registerRoute(/\/version\.json(\?.*)?$/i, new workbox.NetworkOnly(), 'GET');
   workbox.registerRoute(/^https:\/\/fonts\.googleapis\.com\/.*/i, new workbox.CacheFirst({
     "cacheName": "google-fonts-cache",
     plugins: [new workbox.ExpirationPlugin({
