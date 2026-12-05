@@ -1,5 +1,5 @@
 {
-  "version": "3.0.6",
-  "releasedAt": "2026-12-04",
-  "notes": "AI 자동 일정등록 팝업 · Windows 모닝 브리핑 · 원클릭 자동 버전 업데이트 지원"
+  "version": "3.0.7",
+  "releasedAt": "2026-12-05",
+  "notes": "Windows Google 클라우드 실동기화 · HiDPI 글자/비율 전면 보정 · 라운드 토스트 알림 · iOS 공유 연동 개선"
 }
